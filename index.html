@@ -73,6 +73,20 @@ td.n{font:700 30px 'Inter Tight';letter-spacing:-.03em;color:var(--cream)}
 .pts li{font:400 18px/1.45 'Inter Tight';color:#e2d5c7;padding-left:22px;position:relative}
 .pts li::before{content:"";position:absolute;left:0;top:10px;width:8px;height:8px;border-radius:50%;background:var(--copper)}
 .ph{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);font:500 11px 'Inter Tight';letter-spacing:.18em;text-transform:uppercase;color:#ffffff55;border:1px dashed #ffffff30;border-radius:99px;padding:6px 12px;white-space:nowrap}
+.step{position:relative;border-radius:20px;overflow:hidden;background:var(--esp);border:1px solid var(--line)}
+.step .im{position:absolute;left:0;right:0;top:0;height:300px;background-size:cover;background-position:center}
+.step .tx{position:absolute;left:20px;right:20px;bottom:20px}
+.step .n{font:800 44px/1 'Inter Tight';letter-spacing:-.04em;color:var(--copper)}
+.step .h{display:block;font:700 21px/1.2 'Inter Tight';margin:8px 0 6px;color:var(--cream)}
+.step .d{font:400 14px/1.45 'Inter Tight';color:#cdbfb1}
+.faq{display:grid;grid-template-columns:1fr 1fr 1fr;gap:14px}
+.faq .card{padding:22px}
+.faq .card b{font-size:21px;line-height:1.2;letter-spacing:-.02em;margin-bottom:8px}
+.faq .card span{font-size:14px}
+.tag{display:inline-block;margin-top:10px;font:600 10px 'Inter Tight';letter-spacing:.18em;text-transform:uppercase;border-radius:99px;padding:4px 9px}
+.tag.ok{color:#9fd3a8;border:1px solid #9fd3a855}
+.tag.open{color:var(--copper);border:1px solid #d58a5a66}
+.tight td{padding:11px 14px;font-size:16px}
 </style>
 </head>
 <body>
@@ -101,7 +115,7 @@ td.n{font:700 30px 'Inter Tight';letter-spacing:-.03em;color:var(--cream)}
   </div>
   <ul class="pts a4" style="position:absolute;left:64px;right:64px;top:390px">
     <li>Enamel is at risk in the 20 minutes after coffee or food, when the mouth turns acidic. Dentists say: don't brush straight away.</li>
-    <li>Hush: a soft nicotine-free pouch, under the lip for 20 minutes. No chewing, nothing to spit out, nothing shows.</li>
+    <li>Hush: a small soft nicotine-free pouch. Tuck it under your upper lip after coffee, leave it 20 minutes, then take it out and bin it. No chewing, nothing to spit, nothing shows.</li>
     <li>In the US, oral-care pouches sell at about $60 a month. In Germany, none are sold yet.</li>
     <li>It pays on its own: from the 2-month pack up, every new customer is profitable, if a maker fills it for €11.77 or less.</li>
     <li>The ask: approve Hush as a second hero and let us ask pouch makers for a quote.</li>
@@ -166,6 +180,104 @@ td.n{font:700 30px 'Inter Tight';letter-spacing:-.03em;color:var(--cream)}
   <aside class="notes">EU: sold as a food (German authorities treat oral pouches as food; LGL Bayern). No nano-hydroxyapatite in the EU version (Reg. 2024/858 allows it only in toothpaste and mouthwash). US version can add nHAP as a cosmetic, like the US leaders. "First": no oral-care pouch found in DE on 3 Dec; re-check before any ad.</aside>
 </section>
 
+
+<!-- HOW TO USE -->
+<section class="slide">
+  <div class="txtL" style="width:1150px;top:44px">
+    <span class="kick a1">How to use it</span>
+    <h2 class="mid a2" style="margin-top:14px;font-size:56px">Four steps. <i>Twenty minutes.</i></h2>
+  </div>
+  <div style="position:absolute;left:64px;right:64px;top:176px;bottom:70px;display:grid;grid-template-columns:repeat(4,1fr);gap:14px">
+    <div class="step a2"><div class="im" style="background-image:url(img/shot1.jpg);background-position:center 70%"></div><div class="tx"><span class="n">1</span><b class="h">Take one</b><span class="d">After coffee or a meal, lift one pouch from the tin. About 3 × 1.5 cm, soft fleece.</span></div></div>
+    <div class="step a3"><div class="im" id="use1" style="background-image:url(img/use1_v4.jpg);background-size:150%;background-position:58% 36%"></div><div class="tx"><span class="n">2</span><b class="h">Tuck it under your upper lip</b><span class="d">Lift the lip, place it on the gum above the front teeth, let go. Mouth closed.</span></div></div>
+    <div class="step a4"><div class="im" style="background-image:url(img/shot3.jpg);background-position:center 30%"></div><div class="tx"><span class="n">3</span><b class="h">Leave it 20 minutes</b><span class="d">Talk, work, sit in a meeting. Nothing shows. Swallow as normal.</span></div></div>
+    <div class="step a5"><div class="im" id="use3" style="background-image:url(img/use3_v3.jpg);background-position:center 45%"></div><div class="tx"><span class="n">4</span><b class="h">Take it out, bin it</b><span class="d">Nothing to spit. Drop it in the upturned lid, bin it later.</span></div></div>
+  </div>
+  <p class="small a5" style="position:absolute;left:64px;bottom:30px">Up to 3 a day: after coffee, lunch and dinner. One tin lasts about a week.</p>
+  <div class="pn mono">06</div>
+  <aside class="notes">Steps 2 and 4 photos: Jairo makes use1/use3 (pack research/Pasha_ChatGPT_Pack_Hush_HowToUse_v2_2026-12-04.md). Wear time 20 min = the window in the problem slide; Smile+ says up to 40. Pasha to confirm wear time and side switching.</aside>
+</section>
+
+<!-- WHERE IT SITS -->
+<section class="slide">
+  <div class="txtL" style="width:560px;top:70px">
+    <span class="kick a1">Where it sits</span>
+    <h2 class="mid a2" style="margin-top:18px">Between lip and gum.<br><i>Out of sight.</i></h2>
+    <p class="lead a3" style="margin-top:24px">The pouch rests in the soft pocket between the upper lip and the gum. Saliva slowly takes up what's inside and carries it over the teeth. Nothing to chew, nothing in the way of talking.</p>
+    <ul class="pts a4" style="margin-top:26px">
+      <li>Left side today, right side next time</li>
+      <li>Remove it after 20 minutes</li>
+      <li>No nicotine, no tobacco, no burn</li>
+    </ul>
+  </div>
+  <svg class="a3" viewBox="0 0 560 520" width="560" height="520" style="position:absolute;right:50px;top:90px" font-family="Inter Tight">
+    <defs>
+      <radialGradient id="glow" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#d58a5a" stop-opacity=".6"/><stop offset="1" stop-color="#d58a5a" stop-opacity="0"/></radialGradient>
+      <linearGradient id="fadeG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".2" stop-color="#fff" stop-opacity="1"/></linearGradient>
+      <mask id="fade"><rect x="0" y="0" width="560" height="460" fill="url(#fadeG)"/></mask>
+      <linearGradient id="gumF" x1="0" x2="1"><stop offset="0" stop-color="#c9775a" stop-opacity=".55"/><stop offset="1" stop-color="#8a4a36" stop-opacity=".35"/></linearGradient>
+    </defs>
+    <g mask="url(#fade)">
+      <!-- lip tissue -->
+      <path d="M160 -10 C150 70 140 130 148 200 C154 270 146 330 178 370 C198 394 238 396 262 378 C276 368 282 352 280 336 C270 290 240 240 230 180 C222 130 226 80 248 70 L252 -10 Z" fill="#f2e8dc" fill-opacity=".08"/>
+      <!-- tooth (root shows through the gum) -->
+      <path d="M330 30 C356 30 372 120 368 220 C364 300 340 370 312 420 C304 432 288 428 290 414 C296 360 300 290 300 220 C300 130 308 30 330 30 Z" fill="#f2e8dc" fill-opacity=".18" stroke="#f2e8dc" stroke-width="2"/>
+      <!-- gum -->
+      <path d="M252 -10 L248 70 C268 62 276 90 274 130 C272 170 276 200 292 220 C302 230 316 232 326 228 C340 226 353 232 362 240 C392 214 404 140 398 -10 Z" fill="url(#gumF)"/>
+      <!-- outlines -->
+      <path d="M160 -10 C150 70 140 130 148 200 C154 270 146 330 178 370 C198 394 238 396 262 378 C276 368 282 352 280 336" fill="none" stroke="#f2e8dc" stroke-width="2.5" stroke-linecap="round"/>
+      <path d="M280 336 C270 290 240 240 230 180 C222 130 226 80 248 70 C268 62 276 90 274 130 C272 170 276 200 292 220 C302 230 316 232 326 228 C340 226 353 232 362 240 C392 214 404 140 398 -10" fill="none" stroke="#e7a58a" stroke-width="2" stroke-linecap="round"/>
+    </g>
+    <!-- pouch in the fold -->
+    <ellipse cx="251" cy="140" rx="62" ry="80" fill="url(#glow)"/>
+    <rect x="237" y="94" width="28" height="94" rx="13" fill="#f2e8dc" stroke="#d58a5a" stroke-width="2.5" transform="rotate(-6 251 141)"/>
+    <!-- labels -->
+    <g font-size="12" letter-spacing="2.2" fill="#a8988a">
+      <line x1="64" y1="260" x2="150" y2="260" stroke="#a8988a" stroke-opacity=".6"/><text x="0" y="256">UPPER</text><text x="0" y="272">LIP</text>
+      <line x1="262" y1="150" x2="456" y2="300" stroke="#d58a5a"/><text x="462" y="300" fill="#d58a5a" font-weight="700">HUSH</text><text x="462" y="316" fill="#d58a5a">POUCH</text>
+      <line x1="388" y1="150" x2="456" y2="150" stroke="#a8988a" stroke-opacity=".6"/><text x="462" y="154">GUM</text>
+      <line x1="330" y1="340" x2="456" y2="390" stroke="#a8988a" stroke-opacity=".6"/><text x="462" y="388">FRONT</text><text x="462" y="404">TOOTH</text>
+    </g>
+    <text x="0" y="500" font-size="12" letter-spacing="2" fill="#a8988a">SIDE VIEW · SCHEMATIC, NOT TO SCALE</text>
+  </svg>
+  <div class="pn mono">07</div>
+  <aside class="notes">Drawn by us, schematic. "Left side today, right side next time": a design idea to spread contact; Pasha to confirm (Reddit users fear a pouch in one spot hurts the gum).</aside>
+</section>
+
+<!-- QUESTIONS -->
+<section class="slide">
+  <div class="txtL" style="width:1150px;top:44px">
+    <span class="kick a1">The questions everyone asks</span>
+    <h2 class="mid a2" style="margin-top:14px;font-size:56px">Before they buy, <i>people ask this.</i></h2>
+  </div>
+  <div class="faq" style="position:absolute;left:64px;right:64px;top:180px">
+    <div class="card a2"><b>Do I spit it out?</b><span>No. You swallow as normal. After 20 minutes you take the pouch out and bin it.</span><br><span class="tag ok">Answered</span></div>
+    <div class="card a2"><b>Can people see it?</b><span>No. It's about 3 × 1.5 cm and sits behind the upper lip. You can talk normally.</span><br><span class="tag ok">Answered</span></div>
+    <div class="card a3"><b>Is there nicotine?</b><span>None. No nicotine, no tobacco, no caffeine. "Nicotine-free" on every tin.</span><br><span class="tag ok">Answered</span></div>
+    <div class="card a3"><b>Is 20 minutes uncomfortable?</b><span>Pouch users wear them far longer. Whether first-timers find it comfortable is what the 100-person test checks.</span><br><span class="tag open">The test answers it</span></div>
+    <div class="card a4"><b>Is it safe for my gums?</b><span>The most common fear online. A soft, small pouch, 20 minutes, switching sides. Pasha signs off the design.</span><br><span class="tag open">Pasha to confirm</span></div>
+    <div class="card a4"><b>Can I drink with it in?</b><span>Water, probably yes; it may shorten how long it works. Better to wait the 20 minutes.</span><br><span class="tag open">Pasha to confirm</span></div>
+  </div>
+  <div class="pn mono">08</div>
+  <aside class="notes">Answered = follows from the design. Open = not known yet; never claim in ads until confirmed. Smile+ (US) is worn up to 40 minutes per its own posts.</aside>
+</section>
+
+<!-- WHAT BUYERS SAY -->
+<section class="slide">
+  <div class="txtL" style="width:1150px;top:44px">
+    <span class="kick a1">What buyers say · 7 Reddit threads read in full</span>
+    <h2 class="mid a2" style="margin-top:14px;font-size:56px">Three worries. <i>A dentist answers two.</i></h2>
+  </div>
+  <div style="position:absolute;left:64px;right:64px;top:196px;display:grid;grid-template-columns:repeat(3,1fr);gap:16px">
+    <div class="card a2" style="border-color:#d58a5a66;background:#d58a5a0d"><span class="mono">6 times · 4 threads</span><b class="cu" style="margin-top:12px;font-size:30px">"Will it hurt my gums?"</b><span>People fear that a pouch, even nicotine-free, damages the gum where it sits. A pouch designed by a dentist answers it, once Pasha confirms the design.</span></div>
+    <div class="card a3" style="border-color:#d58a5a66;background:#d58a5a0d"><span class="mono">4 times · 2 threads</span><b class="cu" style="margin-top:12px;font-size:30px">"Can I trust it?"</b><span>New pouch brands look like marketing. People ask for independent dentists and say a dentist-approved pouch would appeal. Pasha on camera answers it.</span></div>
+    <div class="card a4"><span class="mono">5 times · 3 threads</span><b style="margin-top:12px;font-size:30px">"Too expensive"</b><span>The one real US user review we found liked the pouch (whiter teeth, no sensitivity) and complained only about the cost. Hush: about €0.40 a pouch.</span></div>
+  </div>
+  <p class="lead a5" style="position:absolute;left:64px;top:470px;max-width:1100px;font-size:16px">Counted only if seen at least twice. Most posters are people quitting nicotine pouches; they also want a "burn" and long wear, so they are our second audience, not the first. Coffee drinkers are not covered by these threads: the 100-person test covers them. Sources in research/Pasha_Hush_Reddit_Read_2026-12-04.md.</p>
+  <div class="pn mono">09</div>
+  <aside class="notes">Read 4 Dec from pages Jairo saved. 2 r/askdentists threads had all replies removed. A Vancouver dentist announced a similar pouch (Öra): see risks.</aside>
+</section>
+
 <!-- 6 THREE MOMENTS -->
 <section class="slide" style="background:#060403">
   <div class="bento">
@@ -189,13 +301,13 @@ td.n{font:700 30px 'Inter Tight';letter-spacing:-.03em;color:var(--cream)}
 <!-- 7 FILM -->
 <section class="slide" style="background:#060403">
   <div class="txtL" style="width:520px;top:120px">
-    <span class="kick a1">The concept film · 25 s · silent</span>
+    <span class="kick a1">The concept film · 28 s · silent</span>
     <h2 class="mid a2" style="margin-top:18px">How it looks<br><i>in the feed.</i></h2>
-    <p class="lead a3" style="margin-top:20px">The switch line, the pouch, the 20 minutes, the meeting, the dentist, the three tins, the refill.</p>
+    <p class="lead a3" style="margin-top:20px">The switch line, the pouch, the tuck, the 20 minutes, the meeting, out into the lid, the dentist, the three tins, the refill.</p>
     <p class="small a4" style="margin-top:16px">Built from concept images. Final ads use the real product and Pasha on camera.</p>
   </div>
-  <div class="a2" style="position:absolute;right:120px;top:36px;bottom:36px;width:363px;border-radius:24px;overflow:hidden;box-shadow:0 30px 80px #000;border:1px solid #ffffff1a;background:linear-gradient(160deg,#2a1d16,#0b0807)"><video src="img/hush_concept.mp4" poster="img/hush_concept_poster.jpg" muted loop playsinline preload="auto" style="width:100%;height:100%;object-fit:cover;display:block"></video></div>
-  <div class="pn mono">07</div>
+  <div class="a2" style="position:absolute;right:120px;top:36px;bottom:36px;width:363px;border-radius:24px;overflow:hidden;box-shadow:0 30px 80px #000;border:1px solid #ffffff1a;background:linear-gradient(160deg,#2a1d16,#0b0807)"><video src="img/hush_concept_v4.mp4" poster="img/hush_concept_v4_poster.jpg" muted loop playsinline preload="auto" style="width:100%;height:100%;object-fit:cover;display:block"></video></div>
+  <div class="pn mono">11</div>
 </section>
 
 <!-- 8 THE LAB ASK -->
@@ -210,7 +322,7 @@ td.n{font:700 30px 'Inter Tight';letter-spacing:-.03em;color:var(--cream)}
     <div class="card a4"><span class="mono">The maker</span><b style="margin-top:12px;font-size:28px">Pouch filler</b><span>The Hungarian lab first; if it has no pouch machines, a co-packer that takes small batches. Prices at 100, 1,000 and 5,000 tins.</span></div>
   </div>
   <p class="small a5" style="position:absolute;left:64px;bottom:40px;max-width:1100px">No maker chosen yet. We'd simply be a customer, and we ask to own the formula.</p>
-  <div class="pn mono">08</div>
+  <div class="pn mono">12</div>
   <aside class="notes">Ceilings from economics.py (3 Dec), not quotes. Food route: every ingredient must be an authorised food ingredient; a food-law check comes before launch. Lab follow-up email drafted, not sent.</aside>
 </section>
 
@@ -235,7 +347,7 @@ td.n{font:700 30px 'Inter Tight';letter-spacing:-.03em;color:var(--cream)}
     <span>if a maker fills 100 pouches in 5 tins for €11.77 or less. The 1-month pack loses money on a new customer, so ads sell the 3- and 4-month packs and the subscription carries the rest.</span>
   </div>
   <p class="small a5" style="position:absolute;left:64px;bottom:40px;max-width:1100px">VAT 7% (food, tax adviser to confirm). Ads €25 per new customer, shipping €6.50. At €37 ads the 4-month pack still makes +€18.35. US pouches sell at $59.95 a month.</p>
-  <div class="pn mono">09</div>
+  <div class="pn mono">13</div>
   <aside class="notes">economics.py, 3 Dec: research/Pasha_Card_Coda_Pouch_2026-12-03.md. Lab ceiling €11.77 (7% VAT), €9.48 (19%), €8.77 at €37 ads; break-even €19.36.</aside>
 </section>
 
@@ -252,7 +364,7 @@ td.n{font:700 30px 'Inter Tight';letter-spacing:-.03em;color:var(--cream)}
     <div class="card a5"><span class="mono">Month 6</span><b class="cu" style="margin-top:10px;font-size:28px">$20k</b><span>in sales a month: the milestone that unlocks Amazon. Then $50k by month 12, $80k by 18–24.</span></div>
   </div>
   <p class="small a5" style="position:absolute;left:64px;bottom:40px;max-width:1000px">Number to watch: how many buyers take the 3- or 4-month pack, and how many keep the refill after month 1.</p>
-  <div class="pn mono">10</div>
+  <div class="pn mono">14</div>
   <aside class="notes">Mould: Shopify + Meta first, own the customer, one product launched at a time; step 1 quantity packs + subscription, step 2 one add-on, step 3 a second hero and mixed kits.</aside>
 </section>
 
@@ -269,7 +381,7 @@ td.n{font:700 30px 'Inter Tight';letter-spacing:-.03em;color:var(--cream)}
     <div class="card a4"><span class="mono">Then, every month</span><b style="margin-top:12px">≈ €700</b><span>Meta ads ≈ €520 · Shopify €36 · apps €45 · content €60–100 · packaging law €17</span></div>
   </div>
   <p class="small a5" style="position:absolute;left:64px;bottom:40px;max-width:1100px">Cost lines from our standard launch sheet. Batch and tin figures are estimates until pouch makers quote; a custom tin may cost more.</p>
-  <div class="pn mono">11</div>
+  <div class="pn mono">15</div>
   <aside class="notes">costs.md (9 Nov): batch $500–1,000 → €430–860 is the lab figure; a pouch co-packer is not quoted and may differ. Custom tin tooling not priced (risk slide). Website, photos and copy = Jairo's time.</aside>
 </section>
 
@@ -289,7 +401,7 @@ td.n{font:700 30px 'Inter Tight';letter-spacing:-.03em;color:var(--cream)}
     </table>
   </div>
   <p class="small a4" style="position:absolute;left:64px;bottom:40px">Amazon fees not checked yet · no Amazon data used in this deck</p>
-  <div class="pn mono">12</div>
+  <div class="pn mono">16</div>
   <aside class="notes">US: cosmetic with nHAP, no drug claims ("prevents cavities", "reduces sensitivity" are OTC drug claims). Two formulas: EU food, US cosmetic.</aside>
 </section>
 
@@ -299,17 +411,19 @@ td.n{font:700 30px 'Inter Tight';letter-spacing:-.03em;color:var(--cream)}
     <span class="kick a1">Rules and risks</span>
     <h2 class="mid a2" style="margin-top:18px">Where it could break, <i>and the fix.</i></h2>
   </div>
-  <div class="a3" style="position:absolute;left:64px;right:64px;top:224px">
-    <table>
+  <div class="a3" style="position:absolute;left:64px;right:64px;top:200px">
+    <table class="tight">
       <tr><th style="width:52%">Risk</th><th>What we do</th></tr>
       <tr><td>As a food in the EU, no "whitens" or "repairs enamel" claims</td><td>Plain wording only ("sugar-free, with xylitol, after coffee"); the 20 minutes is education, not a claim</td></tr>
       <tr><td>Pouches look like nicotine; ad platforms are strict there</td><td>Never imply nicotine; "nicotine-free" on every pack and ad</td></tr>
       <tr><td>The maker may have no pouch machines</td><td>Ask the lab first, then a pouch co-packer, with the €11.77 ceiling</td></tr>
       <tr><td>Taxed at 19% instead of 7%</td><td>Tax adviser first; the ceiling drops to €9.48</td></tr>
-      <tr><td>New in Germany: no German sales data yet</td><td>The 100-person test before any stock is ordered</td></tr>
+      <tr><td>New in Germany: no German sales data yet; comfort for first-timers unknown</td><td>The 100-person test before any stock is ordered</td></tr>
+      <tr><td>People fear pouches hurt the gums</td><td>Pasha designs for it (size, softness, 20 minutes, switch sides) before any gum wording</td></tr>
+      <tr><td>A Vancouver dentist plans a similar pouch (Öra), US first, ~$0.56 a pouch</td><td>Germany first, where nobody sells one; move fast; nothing found online yet</td></tr>
     </table>
   </div>
-  <div class="pn mono">13</div>
+  <div class="pn mono">17</div>
   <aside class="notes">Legal note: research/Pasha_Coda_Pouch_Legal_2026-12-03.md. Name "Hush": trademark not checked yet (EUIPO, USPTO).</aside>
 </section>
 
